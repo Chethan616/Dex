@@ -121,6 +121,7 @@ export const HOSTED_CONNECTORS: HostedConnector[] = [
   { id: 'biorender', name: 'BioRender', blurb: 'Scientific figures and icons.', category: 'Research & health', audiences: ['doctor', 'student'], url: 'https://mcp.services.biorender.com/mcp', auth: 'oauth', mark: m('B', '#0e9f6e') },
   { id: 'huggingface-hub', name: 'Hugging Face Hub', blurb: 'Search models, datasets, papers and Spaces. No sign-in.', category: 'Research & health', audiences: ['engineer', 'student'], url: 'https://huggingface.co/mcp', auth: 'none', mark: m('🤗', '#ffd21e', '#1b1b1b') },
   { id: 'exa', name: 'Exa', blurb: 'Web search built for AI: fresh pages and code. No sign-in.', category: 'Research & health', audiences: ['student', 'engineer', 'work'], url: 'https://mcp.exa.ai/mcp', auth: 'none', mark: m('E', '#1f40ed') },
+  { id: 'health-vietnam', name: 'Health Vietnam', blurb: 'Public health guides, WHO Asia-Pacific clinical calculators and directory data. No sign-in.', category: 'Research & health', audiences: ['doctor', 'student'], url: 'https://healthvietnam.com/mcp', auth: 'none', mark: m('HV', '#0d9488') },
 
   // Travel & food
   { id: 'kiwi', name: 'Kiwi.com flights', blurb: 'Search flights between any two places, with booking links. No sign-in.', category: 'Travel & food', audiences: ['student', 'work', 'business'], url: 'https://mcp.kiwi.com', auth: 'none', mark: m('K', '#00a991'), featured: true },
